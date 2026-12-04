@@ -5,8 +5,8 @@
   "artistMbid": "0d79fe8e-ba27-4859-bb8c-2f255f346853",
   "tour": "ARIRANG",
   "year": 2026,
-  "lastUpdated": "2026-12-03T03:07:48.321Z",
-  "completedShows": 65,
+  "lastUpdated": "2026-12-04T04:48:17.566Z",
+  "completedShows": 66,
   "coreThreshold": 0.68,
   "coreSongs": [
     "2.0",
@@ -1494,6 +1494,39 @@
       "setlistId": "2374646f",
       "versionId": "g33329015",
       "url": "https://www.setlist.fm/setlist/bts/2026/kaohsiung-national-stadium-kaohsiung-city-taiwan-2374646f.html"
+    },
+    {
+      "song": "Happy Birthday to You",
+      "city": "Bangkok",
+      "country": "Tailandia",
+      "date": "3 diciembre",
+      "dateISO": "2026-12-03",
+      "venue": "Rajamangala National Stadium",
+      "setlistId": "3374646d",
+      "versionId": "g3332d47",
+      "url": "https://www.setlist.fm/setlist/bts/2026/rajamangala-national-stadium-bangkok-thailand-3374646d.html"
+    },
+    {
+      "song": "Outro: Love Is Not Over",
+      "city": "Bangkok",
+      "country": "Tailandia",
+      "date": "3 diciembre",
+      "dateISO": "2026-12-03",
+      "venue": "Rajamangala National Stadium",
+      "setlistId": "3374646d",
+      "versionId": "g3332d47",
+      "url": "https://www.setlist.fm/setlist/bts/2026/rajamangala-national-stadium-bangkok-thailand-3374646d.html"
+    },
+    {
+      "song": "Boyz With Fun",
+      "city": "Bangkok",
+      "country": "Tailandia",
+      "date": "3 diciembre",
+      "dateISO": "2026-12-03",
+      "venue": "Rajamangala National Stadium",
+      "setlistId": "3374646d",
+      "versionId": "g3332d47",
+      "url": "https://www.setlist.fm/setlist/bts/2026/rajamangala-national-stadium-bangkok-thailand-3374646d.html"
     }
   ],
   "shows": [
@@ -3770,6 +3803,42 @@
         "Dynamite",
         "Embarrassed",
         "Boy With Luv",
+        "Please",
+        "Into the Sun"
+      ]
+    },
+    {
+      "id": "3374646d",
+      "versionId": "g3332d47",
+      "eventDate": "03-12-2026",
+      "dateISO": "2026-12-03",
+      "city": "Bangkok",
+      "country": "Tailandia",
+      "venue": "Rajamangala National Stadium",
+      "url": "https://www.setlist.fm/setlist/bts/2026/rajamangala-national-stadium-bangkok-thailand-3374646d.html",
+      "songs": [
+        "Hooligan",
+        "Aliens",
+        "Run BTS",
+        "they don't know 'bout us",
+        "Like Animals",
+        "FAKE LOVE",
+        "SWIM",
+        "Merry Go Round",
+        "2.0",
+        "NORMAL",
+        "Not Today",
+        "MIC Drop",
+        "FYA",
+        "Fire",
+        "Body to Body",
+        "IDOL",
+        "Come Over",
+        "Butter",
+        "Dynamite",
+        "Happy Birthday to You",
+        "Outro: Love Is Not Over",
+        "Boyz With Fun",
         "Please",
         "Into the Sun"
       ]
