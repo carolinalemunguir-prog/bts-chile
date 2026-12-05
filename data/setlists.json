@@ -5,8 +5,8 @@
   "artistMbid": "0d79fe8e-ba27-4859-bb8c-2f255f346853",
   "tour": "ARIRANG",
   "year": 2026,
-  "lastUpdated": "2026-12-05T08:26:27.573Z",
-  "completedShows": 66,
+  "lastUpdated": "2026-12-05T18:24:41.724Z",
+  "completedShows": 67,
   "coreThreshold": 0.68,
   "coreSongs": [
     "2.0",
@@ -1527,6 +1527,39 @@
       "setlistId": "3374646d",
       "versionId": "g3332d47",
       "url": "https://www.setlist.fm/setlist/bts/2026/rajamangala-national-stadium-bangkok-thailand-3374646d.html"
+    },
+    {
+      "song": "Pied Piper",
+      "city": "Bangkok",
+      "country": "Tailandia",
+      "date": "5 diciembre",
+      "dateISO": "2026-12-05",
+      "venue": "Rajamangala National Stadium",
+      "setlistId": "3b74646c",
+      "versionId": "g53330761",
+      "url": "https://www.setlist.fm/setlist/bts/2026/rajamangala-national-stadium-bangkok-thailand-3b74646c.html"
+    },
+    {
+      "song": "Whalien 52",
+      "city": "Bangkok",
+      "country": "Tailandia",
+      "date": "5 diciembre",
+      "dateISO": "2026-12-05",
+      "venue": "Rajamangala National Stadium",
+      "setlistId": "3b74646c",
+      "versionId": "g53330761",
+      "url": "https://www.setlist.fm/setlist/bts/2026/rajamangala-national-stadium-bangkok-thailand-3b74646c.html"
+    },
+    {
+      "song": "Anpanman",
+      "city": "Bangkok",
+      "country": "Tailandia",
+      "date": "5 diciembre",
+      "dateISO": "2026-12-05",
+      "venue": "Rajamangala National Stadium",
+      "setlistId": "3b74646c",
+      "versionId": "g53330761",
+      "url": "https://www.setlist.fm/setlist/bts/2026/rajamangala-national-stadium-bangkok-thailand-3b74646c.html"
     }
   ],
   "shows": [
@@ -3839,6 +3872,42 @@
         "Happy Birthday to You",
         "Outro: Love Is Not Over",
         "Boyz With Fun",
+        "Please",
+        "Into the Sun"
+      ]
+    },
+    {
+      "id": "3b74646c",
+      "versionId": "g53330761",
+      "eventDate": "05-12-2026",
+      "dateISO": "2026-12-05",
+      "city": "Bangkok",
+      "country": "Tailandia",
+      "venue": "Rajamangala National Stadium",
+      "url": "https://www.setlist.fm/setlist/bts/2026/rajamangala-national-stadium-bangkok-thailand-3b74646c.html",
+      "songs": [
+        "Hooligan",
+        "Aliens",
+        "Run BTS",
+        "they don't know 'bout us",
+        "Like Animals",
+        "FAKE LOVE",
+        "SWIM",
+        "Merry Go Round",
+        "2.0",
+        "NORMAL",
+        "Not Today",
+        "MIC Drop",
+        "FYA",
+        "Fire",
+        "Body to Body",
+        "IDOL",
+        "Come Over",
+        "Butter",
+        "Dynamite",
+        "Pied Piper",
+        "Whalien 52",
+        "Anpanman",
         "Please",
         "Into the Sun"
       ]
