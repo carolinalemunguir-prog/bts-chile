@@ -5,7 +5,7 @@
   "artistMbid": "0d79fe8e-ba27-4859-bb8c-2f255f346853",
   "tour": "ARIRANG",
   "year": 2026,
-  "lastUpdated": "2026-12-06T00:34:02.739Z",
+  "lastUpdated": "2026-12-06T08:11:35.875Z",
   "completedShows": 67,
   "coreThreshold": 0.68,
   "coreSongs": [
@@ -1536,7 +1536,7 @@
       "dateISO": "2026-12-05",
       "venue": "Rajamangala National Stadium",
       "setlistId": "3b74646c",
-      "versionId": "g53330761",
+      "versionId": "g4b337332",
       "url": "https://www.setlist.fm/setlist/bts/2026/rajamangala-national-stadium-bangkok-thailand-3b74646c.html"
     },
     {
@@ -1547,7 +1547,7 @@
       "dateISO": "2026-12-05",
       "venue": "Rajamangala National Stadium",
       "setlistId": "3b74646c",
-      "versionId": "g53330761",
+      "versionId": "g4b337332",
       "url": "https://www.setlist.fm/setlist/bts/2026/rajamangala-national-stadium-bangkok-thailand-3b74646c.html"
     },
     {
@@ -1558,7 +1558,7 @@
       "dateISO": "2026-12-05",
       "venue": "Rajamangala National Stadium",
       "setlistId": "3b74646c",
-      "versionId": "g53330761",
+      "versionId": "g4b337332",
       "url": "https://www.setlist.fm/setlist/bts/2026/rajamangala-national-stadium-bangkok-thailand-3b74646c.html"
     }
   ],
@@ -3878,7 +3878,7 @@
     },
     {
       "id": "3b74646c",
-      "versionId": "g53330761",
+      "versionId": "g4b337332",
       "eventDate": "05-12-2026",
       "dateISO": "2026-12-05",
       "city": "Bangkok",
@@ -3895,6 +3895,7 @@
         "SWIM",
         "Merry Go Round",
         "2.0",
+        "NORMAL",
         "NORMAL",
         "Not Today",
         "MIC Drop",
