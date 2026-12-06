@@ -5,8 +5,8 @@
   "artistMbid": "0d79fe8e-ba27-4859-bb8c-2f255f346853",
   "tour": "ARIRANG",
   "year": 2026,
-  "lastUpdated": "2026-12-06T08:11:35.875Z",
-  "completedShows": 67,
+  "lastUpdated": "2026-12-06T18:14:46.510Z",
+  "completedShows": 68,
   "coreThreshold": 0.68,
   "coreSongs": [
     "2.0",
@@ -1560,6 +1560,28 @@
       "setlistId": "3b74646c",
       "versionId": "g4b337332",
       "url": "https://www.setlist.fm/setlist/bts/2026/rajamangala-national-stadium-bangkok-thailand-3b74646c.html"
+    },
+    {
+      "song": "24/7=Heaven",
+      "city": "Bangkok",
+      "country": "Tailandia",
+      "date": "6 diciembre",
+      "dateISO": "2026-12-06",
+      "venue": "Rajamangala National Stadium",
+      "setlistId": "23746463",
+      "versionId": "g13336149",
+      "url": "https://www.setlist.fm/setlist/bts/2026/rajamangala-national-stadium-bangkok-thailand-23746463.html"
+    },
+    {
+      "song": "So What",
+      "city": "Bangkok",
+      "country": "Tailandia",
+      "date": "6 diciembre",
+      "dateISO": "2026-12-06",
+      "venue": "Rajamangala National Stadium",
+      "setlistId": "23746463",
+      "versionId": "g13336149",
+      "url": "https://www.setlist.fm/setlist/bts/2026/rajamangala-national-stadium-bangkok-thailand-23746463.html"
     }
   ],
   "shows": [
@@ -3909,6 +3931,41 @@
         "Pied Piper",
         "Whalien 52",
         "Anpanman",
+        "Please",
+        "Into the Sun"
+      ]
+    },
+    {
+      "id": "23746463",
+      "versionId": "g13336149",
+      "eventDate": "06-12-2026",
+      "dateISO": "2026-12-06",
+      "city": "Bangkok",
+      "country": "Tailandia",
+      "venue": "Rajamangala National Stadium",
+      "url": "https://www.setlist.fm/setlist/bts/2026/rajamangala-national-stadium-bangkok-thailand-23746463.html",
+      "songs": [
+        "Hooligan",
+        "Aliens",
+        "Run BTS",
+        "they don't know 'bout us",
+        "Like Animals",
+        "FAKE LOVE",
+        "SWIM",
+        "Merry Go Round",
+        "2.0",
+        "NORMAL",
+        "Not Today",
+        "MIC Drop",
+        "FYA",
+        "Fire",
+        "Body to Body",
+        "IDOL",
+        "Come Over",
+        "Butter",
+        "Dynamite",
+        "24/7=Heaven",
+        "So What",
         "Please",
         "Into the Sun"
       ]
