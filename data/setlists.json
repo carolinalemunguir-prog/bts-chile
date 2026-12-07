@@ -5,7 +5,7 @@
   "artistMbid": "0d79fe8e-ba27-4859-bb8c-2f255f346853",
   "tour": "ARIRANG",
   "year": 2026,
-  "lastUpdated": "2026-12-07T00:39:10.712Z",
+  "lastUpdated": "2026-12-07T08:59:00.703Z",
   "completedShows": 68,
   "coreThreshold": 0.68,
   "coreSongs": [
@@ -1569,7 +1569,7 @@
       "dateISO": "2026-12-06",
       "venue": "Rajamangala National Stadium",
       "setlistId": "23746463",
-      "versionId": "g13336149",
+      "versionId": "g3333503d",
       "url": "https://www.setlist.fm/setlist/bts/2026/rajamangala-national-stadium-bangkok-thailand-23746463.html"
     },
     {
@@ -1580,7 +1580,7 @@
       "dateISO": "2026-12-06",
       "venue": "Rajamangala National Stadium",
       "setlistId": "23746463",
-      "versionId": "g13336149",
+      "versionId": "g3333503d",
       "url": "https://www.setlist.fm/setlist/bts/2026/rajamangala-national-stadium-bangkok-thailand-23746463.html"
     }
   ],
@@ -3937,7 +3937,7 @@
     },
     {
       "id": "23746463",
-      "versionId": "g13336149",
+      "versionId": "g3333503d",
       "eventDate": "06-12-2026",
       "dateISO": "2026-12-06",
       "city": "Bangkok",
