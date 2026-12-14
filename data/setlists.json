@@ -5,8 +5,8 @@
   "artistMbid": "0d79fe8e-ba27-4859-bb8c-2f255f346853",
   "tour": "ARIRANG",
   "year": 2026,
-  "lastUpdated": "2026-12-13T13:53:34.740Z",
-  "completedShows": 69,
+  "lastUpdated": "2026-12-14T05:54:01.606Z",
+  "completedShows": 70,
   "coreThreshold": 0.68,
   "coreSongs": [
     "2.0",
@@ -1604,6 +1604,28 @@
       "setlistId": "2b746462",
       "versionId": "g6b301a12",
       "url": "https://www.setlist.fm/setlist/bts/2026/tm-stadium-nasional-kuala-lumpur-malaysia-2b746462.html"
+    },
+    {
+      "song": "Path",
+      "city": "Kuala Lumpur",
+      "country": "Malasia",
+      "date": "13 diciembre",
+      "dateISO": "2026-12-13",
+      "venue": "TM Stadium Nasional",
+      "setlistId": "33746461",
+      "versionId": "g7b307a94",
+      "url": "https://www.setlist.fm/setlist/bts/2026/tm-stadium-nasional-kuala-lumpur-malaysia-33746461.html"
+    },
+    {
+      "song": "I Need U",
+      "city": "Kuala Lumpur",
+      "country": "Malasia",
+      "date": "13 diciembre",
+      "dateISO": "2026-12-13",
+      "venue": "TM Stadium Nasional",
+      "setlistId": "33746461",
+      "versionId": "g7b307a94",
+      "url": "https://www.setlist.fm/setlist/bts/2026/tm-stadium-nasional-kuala-lumpur-malaysia-33746461.html"
     }
   ],
   "shows": [
@@ -4023,6 +4045,41 @@
         "Dynamite",
         "Look Here",
         "Attack on Bangtan",
+        "Please",
+        "Into the Sun"
+      ]
+    },
+    {
+      "id": "33746461",
+      "versionId": "g7b307a94",
+      "eventDate": "13-12-2026",
+      "dateISO": "2026-12-13",
+      "city": "Kuala Lumpur",
+      "country": "Malasia",
+      "venue": "TM Stadium Nasional",
+      "url": "https://www.setlist.fm/setlist/bts/2026/tm-stadium-nasional-kuala-lumpur-malaysia-33746461.html",
+      "songs": [
+        "Hooligan",
+        "Aliens",
+        "Run BTS",
+        "they don't know 'bout us",
+        "Like Animals",
+        "FAKE LOVE",
+        "SWIM",
+        "Merry Go Round",
+        "2.0",
+        "NORMAL",
+        "Not Today",
+        "MIC Drop",
+        "FYA",
+        "Fire",
+        "Body to Body",
+        "IDOL",
+        "Come Over",
+        "Butter",
+        "Dynamite",
+        "Path",
+        "I Need U",
         "Please",
         "Into the Sun"
       ]
