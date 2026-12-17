@@ -5,8 +5,8 @@
   "artistMbid": "0d79fe8e-ba27-4859-bb8c-2f255f346853",
   "tour": "ARIRANG",
   "year": 2026,
-  "lastUpdated": "2026-12-17T10:32:52.459Z",
-  "completedShows": 70,
+  "lastUpdated": "2026-12-17T18:03:07.730Z",
+  "completedShows": 71,
   "coreThreshold": 0.68,
   "coreSongs": [
     "2.0",
@@ -1626,6 +1626,28 @@
       "setlistId": "33746461",
       "versionId": "g7b307a94",
       "url": "https://www.setlist.fm/setlist/bts/2026/tm-stadium-nasional-kuala-lumpur-malaysia-33746461.html"
+    },
+    {
+      "song": "Let Me Know",
+      "city": "Singapore",
+      "country": "Singapur",
+      "date": "17 diciembre",
+      "dateISO": "2026-12-17",
+      "venue": "National Stadium",
+      "setlistId": "3b746460",
+      "versionId": "g3b319450",
+      "url": "https://www.setlist.fm/setlist/bts/2026/national-stadium-singapore-singapore-3b746460.html"
+    },
+    {
+      "song": "I'm Fine",
+      "city": "Singapore",
+      "country": "Singapur",
+      "date": "17 diciembre",
+      "dateISO": "2026-12-17",
+      "venue": "National Stadium",
+      "setlistId": "3b746460",
+      "versionId": "g3b319450",
+      "url": "https://www.setlist.fm/setlist/bts/2026/national-stadium-singapore-singapore-3b746460.html"
     }
   ],
   "shows": [
@@ -4080,6 +4102,41 @@
         "Dynamite",
         "Path",
         "I Need U",
+        "Please",
+        "Into the Sun"
+      ]
+    },
+    {
+      "id": "3b746460",
+      "versionId": "g3b319450",
+      "eventDate": "17-12-2026",
+      "dateISO": "2026-12-17",
+      "city": "Singapore",
+      "country": "Singapur",
+      "venue": "National Stadium",
+      "url": "https://www.setlist.fm/setlist/bts/2026/national-stadium-singapore-singapore-3b746460.html",
+      "songs": [
+        "Hooligan",
+        "Aliens",
+        "Run BTS",
+        "they don't know 'bout us",
+        "Like Animals",
+        "FAKE LOVE",
+        "SWIM",
+        "Merry Go Round",
+        "2.0",
+        "NORMAL",
+        "Not Today",
+        "MIC Drop",
+        "FYA",
+        "Fire",
+        "Body to Body",
+        "IDOL",
+        "Come Over",
+        "Butter",
+        "Dynamite",
+        "Let Me Know",
+        "I'm Fine",
         "Please",
         "Into the Sun"
       ]
