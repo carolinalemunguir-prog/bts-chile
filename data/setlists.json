@@ -5,8 +5,8 @@
   "artistMbid": "0d79fe8e-ba27-4859-bb8c-2f255f346853",
   "tour": "ARIRANG",
   "year": 2026,
-  "lastUpdated": "2026-12-19T09:38:31.952Z",
-  "completedShows": 71,
+  "lastUpdated": "2026-12-19T15:11:53.450Z",
+  "completedShows": 72,
   "coreThreshold": 0.68,
   "coreSongs": [
     "2.0",
@@ -1648,6 +1648,28 @@
       "setlistId": "3b746460",
       "versionId": "g53318bd9",
       "url": "https://www.setlist.fm/setlist/bts/2026/national-stadium-singapore-singapore-3b746460.html"
+    },
+    {
+      "song": "Coffee",
+      "city": "Singapore",
+      "country": "Singapur",
+      "date": "19 diciembre",
+      "dateISO": "2026-12-19",
+      "venue": "National Stadium",
+      "setlistId": "23746467",
+      "versionId": "g2b31e4e2",
+      "url": "https://www.setlist.fm/setlist/bts/2026/national-stadium-singapore-singapore-23746467.html"
+    },
+    {
+      "song": "Blood Sweat & Tears",
+      "city": "Singapore",
+      "country": "Singapur",
+      "date": "19 diciembre",
+      "dateISO": "2026-12-19",
+      "venue": "National Stadium",
+      "setlistId": "23746467",
+      "versionId": "g2b31e4e2",
+      "url": "https://www.setlist.fm/setlist/bts/2026/national-stadium-singapore-singapore-23746467.html"
     }
   ],
   "shows": [
@@ -4137,6 +4159,41 @@
         "Dynamite",
         "Let Me Know",
         "I'm Fine",
+        "Please",
+        "Into the Sun"
+      ]
+    },
+    {
+      "id": "23746467",
+      "versionId": "g2b31e4e2",
+      "eventDate": "19-12-2026",
+      "dateISO": "2026-12-19",
+      "city": "Singapore",
+      "country": "Singapur",
+      "venue": "National Stadium",
+      "url": "https://www.setlist.fm/setlist/bts/2026/national-stadium-singapore-singapore-23746467.html",
+      "songs": [
+        "Hooligan",
+        "Aliens",
+        "Run BTS",
+        "they don't know 'bout us",
+        "Like Animals",
+        "FAKE LOVE",
+        "SWIM",
+        "Merry Go Round",
+        "2.0",
+        "NORMAL",
+        "Not Today",
+        "MIC Drop",
+        "FYA",
+        "Fire",
+        "Body to Body",
+        "IDOL",
+        "Come Over",
+        "Butter",
+        "Dynamite",
+        "Coffee",
+        "Blood Sweat & Tears",
         "Please",
         "Into the Sun"
       ]
