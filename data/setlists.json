@@ -5,8 +5,8 @@
   "artistMbid": "0d79fe8e-ba27-4859-bb8c-2f255f346853",
   "tour": "ARIRANG",
   "year": 2026,
-  "lastUpdated": "2026-12-20T12:52:12.399Z",
-  "completedShows": 72,
+  "lastUpdated": "2026-12-20T19:35:03.176Z",
+  "completedShows": 73,
   "coreThreshold": 0.68,
   "coreSongs": [
     "2.0",
@@ -1670,6 +1670,39 @@
       "setlistId": "23746467",
       "versionId": "g2b31e4e2",
       "url": "https://www.setlist.fm/setlist/bts/2026/national-stadium-singapore-singapore-23746467.html"
+    },
+    {
+      "song": "Outro : Propose",
+      "city": "Singapore",
+      "country": "Singapur",
+      "date": "20 diciembre",
+      "dateISO": "2026-12-20",
+      "venue": "National Stadium",
+      "setlistId": "2b746466",
+      "versionId": "g7331ce3d",
+      "url": "https://www.setlist.fm/setlist/bts/2026/national-stadium-singapore-singapore-2b746466.html"
+    },
+    {
+      "song": "Intro : Skool Luv Affair",
+      "city": "Singapore",
+      "country": "Singapur",
+      "date": "20 diciembre",
+      "dateISO": "2026-12-20",
+      "venue": "National Stadium",
+      "setlistId": "2b746466",
+      "versionId": "g7331ce3d",
+      "url": "https://www.setlist.fm/setlist/bts/2026/national-stadium-singapore-singapore-2b746466.html"
+    },
+    {
+      "song": "Just One Day",
+      "city": "Singapore",
+      "country": "Singapur",
+      "date": "20 diciembre",
+      "dateISO": "2026-12-20",
+      "venue": "National Stadium",
+      "setlistId": "2b746466",
+      "versionId": "g7331ce3d",
+      "url": "https://www.setlist.fm/setlist/bts/2026/national-stadium-singapore-singapore-2b746466.html"
     }
   ],
   "shows": [
@@ -4194,6 +4227,42 @@
         "Dynamite",
         "Coffee",
         "Blood Sweat & Tears",
+        "Please",
+        "Into the Sun"
+      ]
+    },
+    {
+      "id": "2b746466",
+      "versionId": "g7331ce3d",
+      "eventDate": "20-12-2026",
+      "dateISO": "2026-12-20",
+      "city": "Singapore",
+      "country": "Singapur",
+      "venue": "National Stadium",
+      "url": "https://www.setlist.fm/setlist/bts/2026/national-stadium-singapore-singapore-2b746466.html",
+      "songs": [
+        "Hooligan",
+        "Aliens",
+        "Run BTS",
+        "they don't know 'bout us",
+        "Like Animals",
+        "FAKE LOVE",
+        "SWIM",
+        "Merry Go Round",
+        "2.0",
+        "NORMAL",
+        "Not Today",
+        "MIC Drop",
+        "FYA",
+        "Fire",
+        "Body to Body",
+        "IDOL",
+        "Come Over",
+        "Butter",
+        "Dynamite",
+        "Outro : Propose",
+        "Intro : Skool Luv Affair",
+        "Just One Day",
         "Please",
         "Into the Sun"
       ]
