@@ -5,8 +5,8 @@
   "artistMbid": "0d79fe8e-ba27-4859-bb8c-2f255f346853",
   "tour": "ARIRANG",
   "year": 2026,
-  "lastUpdated": "2026-12-22T10:47:18.190Z",
-  "completedShows": 73,
+  "lastUpdated": "2026-12-22T19:38:19.287Z",
+  "completedShows": 74,
   "coreThreshold": 0.68,
   "coreSongs": [
     "2.0",
@@ -1657,7 +1657,7 @@
       "dateISO": "2026-12-19",
       "venue": "National Stadium",
       "setlistId": "23746467",
-      "versionId": "g2b31e4e2",
+      "versionId": "g53311b91",
       "url": "https://www.setlist.fm/setlist/bts/2026/national-stadium-singapore-singapore-23746467.html"
     },
     {
@@ -1668,7 +1668,7 @@
       "dateISO": "2026-12-19",
       "venue": "National Stadium",
       "setlistId": "23746467",
-      "versionId": "g2b31e4e2",
+      "versionId": "g53311b91",
       "url": "https://www.setlist.fm/setlist/bts/2026/national-stadium-singapore-singapore-23746467.html"
     },
     {
@@ -1703,6 +1703,28 @@
       "setlistId": "2b746466",
       "versionId": "g7331ce3d",
       "url": "https://www.setlist.fm/setlist/bts/2026/national-stadium-singapore-singapore-2b746466.html"
+    },
+    {
+      "song": "My Universe",
+      "city": "Singapore",
+      "country": "Singapur",
+      "date": "22 diciembre",
+      "dateISO": "2026-12-22",
+      "venue": "National Stadium",
+      "setlistId": "33746465",
+      "versionId": "g43311bc7",
+      "url": "https://www.setlist.fm/setlist/bts/2026/national-stadium-singapore-singapore-33746465.html"
+    },
+    {
+      "song": "Spring Day",
+      "city": "Singapore",
+      "country": "Singapur",
+      "date": "22 diciembre",
+      "dateISO": "2026-12-22",
+      "venue": "National Stadium",
+      "setlistId": "33746465",
+      "versionId": "g43311bc7",
+      "url": "https://www.setlist.fm/setlist/bts/2026/national-stadium-singapore-singapore-33746465.html"
     }
   ],
   "shows": [
@@ -4198,7 +4220,7 @@
     },
     {
       "id": "23746467",
-      "versionId": "g2b31e4e2",
+      "versionId": "g53311b91",
       "eventDate": "19-12-2026",
       "dateISO": "2026-12-19",
       "city": "Singapore",
@@ -4263,6 +4285,41 @@
         "Outro : Propose",
         "Intro : Skool Luv Affair",
         "Just One Day",
+        "Please",
+        "Into the Sun"
+      ]
+    },
+    {
+      "id": "33746465",
+      "versionId": "g43311bc7",
+      "eventDate": "22-12-2026",
+      "dateISO": "2026-12-22",
+      "city": "Singapore",
+      "country": "Singapur",
+      "venue": "National Stadium",
+      "url": "https://www.setlist.fm/setlist/bts/2026/national-stadium-singapore-singapore-33746465.html",
+      "songs": [
+        "Hooligan",
+        "Aliens",
+        "Run BTS",
+        "they don't know 'bout us",
+        "Like Animals",
+        "FAKE LOVE",
+        "SWIM",
+        "Merry Go Round",
+        "2.0",
+        "NORMAL",
+        "Not Today",
+        "MIC Drop",
+        "FYA",
+        "Fire",
+        "Body to Body",
+        "IDOL",
+        "Come Over",
+        "Butter",
+        "Dynamite",
+        "My Universe",
+        "Spring Day",
         "Please",
         "Into the Sun"
       ]
