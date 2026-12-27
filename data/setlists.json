@@ -5,8 +5,8 @@
   "artistMbid": "0d79fe8e-ba27-4859-bb8c-2f255f346853",
   "tour": "ARIRANG",
   "year": 2026,
-  "lastUpdated": "2026-12-27T13:58:37.326Z",
-  "completedShows": 75,
+  "lastUpdated": "2026-12-27T20:00:47.726Z",
+  "completedShows": 76,
   "coreThreshold": 0.68,
   "coreSongs": [
     "2.0",
@@ -1747,6 +1747,28 @@
       "setlistId": "2374645b",
       "versionId": "g73314691",
       "url": "https://www.setlist.fm/setlist/bts/2026/stadion-utama-gelora-bung-karno-kota-administrasi-jakarta-pusat-indonesia-2374645b.html"
+    },
+    {
+      "song": "ON",
+      "city": "Kota Administrasi Jakarta Pusat",
+      "country": "Indonesia",
+      "date": "27 diciembre",
+      "dateISO": "2026-12-27",
+      "venue": "Stadion Utama Gelora Bung Karno",
+      "setlistId": "2b74645a",
+      "versionId": "g133ebdad",
+      "url": "https://www.setlist.fm/setlist/bts/2026/stadion-utama-gelora-bung-karno-kota-administrasi-jakarta-pusat-indonesia-2b74645a.html"
+    },
+    {
+      "song": "Yet to Come (The Most Beautiful Moment)",
+      "city": "Kota Administrasi Jakarta Pusat",
+      "country": "Indonesia",
+      "date": "27 diciembre",
+      "dateISO": "2026-12-27",
+      "venue": "Stadion Utama Gelora Bung Karno",
+      "setlistId": "2b74645a",
+      "versionId": "g133ebdad",
+      "url": "https://www.setlist.fm/setlist/bts/2026/stadion-utama-gelora-bung-karno-kota-administrasi-jakarta-pusat-indonesia-2b74645a.html"
     }
   ],
   "shows": [
@@ -4377,6 +4399,41 @@
         "Dynamite",
         "If I Ruled the World",
         "Save ME",
+        "Please",
+        "Into the Sun"
+      ]
+    },
+    {
+      "id": "2b74645a",
+      "versionId": "g133ebdad",
+      "eventDate": "27-12-2026",
+      "dateISO": "2026-12-27",
+      "city": "Kota Administrasi Jakarta Pusat",
+      "country": "Indonesia",
+      "venue": "Stadion Utama Gelora Bung Karno",
+      "url": "https://www.setlist.fm/setlist/bts/2026/stadion-utama-gelora-bung-karno-kota-administrasi-jakarta-pusat-indonesia-2b74645a.html",
+      "songs": [
+        "Hooligan",
+        "Aliens",
+        "Run BTS",
+        "they don't know 'bout us",
+        "Like Animals",
+        "FAKE LOVE",
+        "SWIM",
+        "Merry Go Round",
+        "2.0",
+        "NORMAL",
+        "Not Today",
+        "MIC Drop",
+        "FYA",
+        "Fire",
+        "Body to Body",
+        "IDOL",
+        "Come Over",
+        "Butter",
+        "Dynamite",
+        "ON",
+        "Yet to Come (The Most Beautiful Moment)",
         "Please",
         "Into the Sun"
       ]
