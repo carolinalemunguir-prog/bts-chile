@@ -5,8 +5,8 @@
   "artistMbid": "0d79fe8e-ba27-4859-bb8c-2f255f346853",
   "tour": "ARIRANG",
   "year": 2026,
-  "lastUpdated": "2026-12-29T07:40:22.203Z",
-  "completedShows": 76,
+  "lastUpdated": "2026-12-29T17:32:13.487Z",
+  "completedShows": 77,
   "coreThreshold": 0.68,
   "coreSongs": [
     "2.0",
@@ -1769,6 +1769,39 @@
       "setlistId": "2b74645a",
       "versionId": "g133ebdad",
       "url": "https://www.setlist.fm/setlist/bts/2026/stadion-utama-gelora-bung-karno-kota-administrasi-jakarta-pusat-indonesia-2b74645a.html"
+    },
+    {
+      "song": "Happy Birthday to You",
+      "city": "Kota Administrasi Jakarta Pusat",
+      "country": "Indonesia",
+      "date": "29 diciembre",
+      "dateISO": "2026-12-29",
+      "venue": "Stadion Utama Gelora Bung Karno",
+      "setlistId": "4b728b66",
+      "versionId": "g6b3e9662",
+      "url": "https://www.setlist.fm/setlist/bts/2026/stadion-utama-gelora-bung-karno-kota-administrasi-jakarta-pusat-indonesia-4b728b66.html"
+    },
+    {
+      "song": "Blue & Grey",
+      "city": "Kota Administrasi Jakarta Pusat",
+      "country": "Indonesia",
+      "date": "29 diciembre",
+      "dateISO": "2026-12-29",
+      "venue": "Stadion Utama Gelora Bung Karno",
+      "setlistId": "4b728b66",
+      "versionId": "g6b3e9662",
+      "url": "https://www.setlist.fm/setlist/bts/2026/stadion-utama-gelora-bung-karno-kota-administrasi-jakarta-pusat-indonesia-4b728b66.html"
+    },
+    {
+      "song": "BTS Cypher 4",
+      "city": "Kota Administrasi Jakarta Pusat",
+      "country": "Indonesia",
+      "date": "29 diciembre",
+      "dateISO": "2026-12-29",
+      "venue": "Stadion Utama Gelora Bung Karno",
+      "setlistId": "4b728b66",
+      "versionId": "g6b3e9662",
+      "url": "https://www.setlist.fm/setlist/bts/2026/stadion-utama-gelora-bung-karno-kota-administrasi-jakarta-pusat-indonesia-4b728b66.html"
     }
   ],
   "shows": [
@@ -4434,6 +4467,42 @@
         "Dynamite",
         "ON",
         "Yet to Come (The Most Beautiful Moment)",
+        "Please",
+        "Into the Sun"
+      ]
+    },
+    {
+      "id": "4b728b66",
+      "versionId": "g6b3e9662",
+      "eventDate": "29-12-2026",
+      "dateISO": "2026-12-29",
+      "city": "Kota Administrasi Jakarta Pusat",
+      "country": "Indonesia",
+      "venue": "Stadion Utama Gelora Bung Karno",
+      "url": "https://www.setlist.fm/setlist/bts/2026/stadion-utama-gelora-bung-karno-kota-administrasi-jakarta-pusat-indonesia-4b728b66.html",
+      "songs": [
+        "Hooligan",
+        "Aliens",
+        "Run BTS",
+        "they don't know 'bout us",
+        "Like Animals",
+        "FAKE LOVE",
+        "SWIM",
+        "Merry Go Round",
+        "2.0",
+        "NORMAL",
+        "Not Today",
+        "MIC Drop",
+        "FYA",
+        "Fire",
+        "Body to Body",
+        "IDOL",
+        "Come Over",
+        "Butter",
+        "Dynamite",
+        "Happy Birthday to You",
+        "Blue & Grey",
+        "BTS Cypher 4",
         "Please",
         "Into the Sun"
       ]
