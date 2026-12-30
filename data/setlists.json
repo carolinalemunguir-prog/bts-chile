@@ -5,7 +5,7 @@
   "artistMbid": "0d79fe8e-ba27-4859-bb8c-2f255f346853",
   "tour": "ARIRANG",
   "year": 2026,
-  "lastUpdated": "2026-12-29T23:55:39.089Z",
+  "lastUpdated": "2026-12-30T07:17:17.495Z",
   "completedShows": 77,
   "coreThreshold": 0.68,
   "coreSongs": [
@@ -1778,7 +1778,7 @@
       "dateISO": "2026-12-29",
       "venue": "Stadion Utama Gelora Bung Karno",
       "setlistId": "4b728b66",
-      "versionId": "g6b3e9662",
+      "versionId": "g133e8545",
       "url": "https://www.setlist.fm/setlist/bts/2026/stadion-utama-gelora-bung-karno-kota-administrasi-jakarta-pusat-indonesia-4b728b66.html"
     },
     {
@@ -1789,7 +1789,7 @@
       "dateISO": "2026-12-29",
       "venue": "Stadion Utama Gelora Bung Karno",
       "setlistId": "4b728b66",
-      "versionId": "g6b3e9662",
+      "versionId": "g133e8545",
       "url": "https://www.setlist.fm/setlist/bts/2026/stadion-utama-gelora-bung-karno-kota-administrasi-jakarta-pusat-indonesia-4b728b66.html"
     },
     {
@@ -1800,7 +1800,7 @@
       "dateISO": "2026-12-29",
       "venue": "Stadion Utama Gelora Bung Karno",
       "setlistId": "4b728b66",
-      "versionId": "g6b3e9662",
+      "versionId": "g133e8545",
       "url": "https://www.setlist.fm/setlist/bts/2026/stadion-utama-gelora-bung-karno-kota-administrasi-jakarta-pusat-indonesia-4b728b66.html"
     }
   ],
@@ -4473,7 +4473,7 @@
     },
     {
       "id": "4b728b66",
-      "versionId": "g6b3e9662",
+      "versionId": "g133e8545",
       "eventDate": "29-12-2026",
       "dateISO": "2026-12-29",
       "city": "Kota Administrasi Jakarta Pusat",
